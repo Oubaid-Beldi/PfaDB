@@ -1,0 +1,25 @@
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite
+*.db
+sql_app.db
+.env
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+
+# Pytest cache
+.pytest_cache/
